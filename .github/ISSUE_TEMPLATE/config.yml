@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Google's core update guidance
+    url: https://developers.google.com/search/docs/appearance/core-updates
+    about: Official documentation this tool is based on.

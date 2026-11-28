@@ -53,8 +53,8 @@ python3 -m pip install -r ~/.claude/skills/core-update-page-triage/requirements.
 
 ### Claude.ai and the Claude desktop app
 
-1. Download `core-update-page-triage.skill` from the [latest release](https://github.com/nithinkzy/claude-seo-algorithm-update-checker/releases/latest).
-2. In Claude, open **Settings → Capabilities → Skills → Upload skill** and choose the file.
+1. Open the [latest release](https://github.com/nithinkzy/claude-seo-algorithm-update-checker/releases/latest) and download **Source code (zip)**.
+2. In Claude, open **Settings → Capabilities → Skills → Upload skill** and choose the ZIP.
 
 Requirements: Python 3.9 or newer, and [ReportLab](https://pypi.org/project/reportlab/) for the PDF (installed by the command above).
 
